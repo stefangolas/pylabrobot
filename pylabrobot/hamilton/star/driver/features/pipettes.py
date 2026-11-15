@@ -77,6 +77,12 @@ from pylabrobot.resources.tip_rack import (
   check_tip_racks_available,
   tip_origin,
 )
+
+# `C0 TP`'s `td`: 0 lets the firmware take the method from the tip type (`C0 TT`'s `tu`), 1 picks up
+# out of a rack, 2 out of wash liquid. `TipPickupMethod`'s values are `tu`'s (rack 0, wash 1), so
+# sending them as `td` asked for "auto" for a rack and "out of a rack" for wash liquid. Venus sends
+# `td1` for a rack, as the recorded runs below do.
+PICKUP_METHOD_TD = {TipPickupMethod.OUT_OF_RACK: 1, TipPickupMethod.OUT_OF_WASH_LIQUID: 2}
 from pylabrobot.resources.volume_tracker import VolumeTracker, does_volume_tracking
 from pylabrobot.resources.well import Well
 
@@ -4074,7 +4080,7 @@ class Pipettes:
       tp=f"{begin_tip_pick_up_process:04}",
       tz=f"{end_tip_pick_up_process:04}",
       th=f"{minimum_traverse_height_start:04}",
-      td=pickup_method.value,
+      td=PICKUP_METHOD_TD[pickup_method],
     )
 
   def _tip_traverse_height(

@@ -979,7 +979,7 @@ class TestSTARLiquidHandlerCommands(unittest.IsolatedAsyncioTestCase):
           "C0TTid0001tt01tf1tl0519tv03600tg2tu0",
         ),
         _any_write_and_read_command_call(
-          "C0TPid0002xp01179 01179 00000&yp2418 2328 0000&tm1 1 0&tt01tp2244tz2164th2450td0",
+          "C0TPid0002xp01179 01179 00000&yp2418 2328 0000&tm1 1 0&tt01tp2244tz2164th2450td1",
         ),
       ]
     )
@@ -992,7 +992,7 @@ class TestSTARLiquidHandlerCommands(unittest.IsolatedAsyncioTestCase):
           "C0TTid0001tt01tf1tl0519tv03600tg2tu0",
         ),
         _any_write_and_read_command_call(
-          "C0TPid0002xp00000 00000 00000 00000 01179 01179 00000&yp0000 0000 0000 0000 2058 1968 0000&tm0 0 0 0 1 1 0&tt01tp2244tz2164th2450td0",
+          "C0TPid0002xp00000 00000 00000 00000 01179 01179 00000&yp0000 0000 0000 0000 2058 1968 0000&tm0 0 0 0 1 1 0&tt01tp2244tz2164th2450td1",
         ),
       ]
     )
@@ -1841,7 +1841,7 @@ class TestSTARLiquidHandlerCommands(unittest.IsolatedAsyncioTestCase):
     self.STAR._write_and_read_command.assert_has_calls(
       [
         _any_write_and_read_command_call(
-          "C0TPid0002xp01360 01360 01360 01360 00000&yp1380 1290 1200 1110 0000&tm1 1 1 1 0&tt01tp2262tz2162th2450td0"
+          "C0TPid0002xp01360 01360 01360 01360 00000&yp1380 1290 1200 1110 0000&tm1 1 1 1 0&tt01tp2262tz2162th2450td1"
         ),
         _any_write_and_read_command_call(
           "C0TRid0003xp01360 01360 01360 01360 00000&yp1380 1290 1200 1110 0000&tm1 1 1 1 0&tp2262tz2182th2450te2450ti1"
@@ -2497,7 +2497,7 @@ class TestNestedTipRacksGroundTruth(unittest.IsolatedAsyncioTestCase):
           tt = self._sent("C0TT")[4:8]
           self.assertEqual(self._sent("C0TT"), f"C0TT{tt}{definition}")
           self.assertEqual(
-            self._sent("C0TP"), f"C0TPxp{xp}yp{yp}tm1 1 1 1 1 1 1 1{tt}tp{tp}tz1840th2450td0"
+            self._sent("C0TP"), f"C0TPxp{xp}yp{yp}tm1 1 1 1 1 1 1 1{tt}tp{tp}tz1840th2450td1"
           )
           await self.lh.drop_tips(rack["A1:H1"])
           self.assertEqual(
@@ -2555,7 +2555,7 @@ class TestNestedTipRacksGroundTruth(unittest.IsolatedAsyncioTestCase):
         tt = self._sent("C0TT")[4:8]
         self.assertEqual(self._sent("C0TT"), f"C0TT{tt}{definition}")
         self.assertEqual(
-          self._sent("C0TP"), f"C0TPxp{xp}yp{yp}tm1 1 1 1 1 1 1 1{tt}tp{tp}tz2164th2450td0"
+          self._sent("C0TP"), f"C0TPxp{xp}yp{yp}tm1 1 1 1 1 1 1 1{tt}tp{tp}tz2164th2450td1"
         )
         await self.lh.drop_tips(rack["A1:H1"])
         self.assertEqual(
@@ -2600,7 +2600,7 @@ class TestNestedTipRacksGroundTruth(unittest.IsolatedAsyncioTestCase):
         tt = self._sent("C0TT")[4:8]
         self.assertEqual(self._sent("C0TT"), f"C0TT{tt}{definition}")
         self.assertEqual(
-          self._sent("C0TP"), f"C0TPxp{xp}yp{yp}tm1 1 1 1 1 1 1 1{tt}tp{tp}tz2162th2450td0"
+          self._sent("C0TP"), f"C0TPxp{xp}yp{yp}tm1 1 1 1 1 1 1 1{tt}tp{tp}tz2162th2450td1"
         )
         await self.lh.drop_tips(rack["A1:H1"])
         self.assertEqual(

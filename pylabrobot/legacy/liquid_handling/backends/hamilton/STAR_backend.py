@@ -5524,7 +5524,9 @@ class STARBackend(HamiltonLiquidHandler, HamiltonHeaterShakerInterface):
       tp=f"{begin_tip_pick_up_process:04}",
       tz=f"{end_tip_pick_up_process:04}",
       th=f"{minimum_traverse_height_at_beginning_of_a_command:04}",
-      td=pickup_method.value,
+      # td: 0 auto (the tip type's tu), 1 out of a rack, 2 out of wash liquid; TipPickupMethod's
+      # values are tu's (rack 0, wash 1), so they are mapped rather than sent as they are
+      td={TipPickupMethod.OUT_OF_RACK: 1, TipPickupMethod.OUT_OF_WASH_LIQUID: 2}[pickup_method],
     )
 
   @need_iswap_parked

@@ -1917,9 +1917,17 @@ class TestTipHandling(unittest.IsolatedAsyncioTestCase):
       sent,
       [
         "C0TTtt01tf0tl0519tv04000tg2tu0",
-        "C0TPxp04554 04554 00000&yp1458 1368 0000&tm1 1 0&tt01tp2244tz2164th2828td0",
+        "C0TPxp04554 04554 00000&yp1458 1368 0000&tm1 1 0&tt01tp2244tz2164th2828td1",
       ],
     )
+
+  async def test_a_pickup_out_of_wash_liquid_says_so(self):
+    # td: 0 auto, 1 out of a rack, 2 out of wash liquid; the method's own value (wash 1) is tu's
+    from pylabrobot.resources.hamilton.tip_creators import TipPickupMethod
+
+    pipettes, rack, sent = await channels_over_a_rack()
+    await pipettes.pick_up_tips([rack.get_item("A1")], pickup_method=TipPickupMethod.OUT_OF_WASH_LIQUID)
+    self.assertTrue(sent[-1].startswith("C0TP") and sent[-1].endswith("td2"), sent[-1])
 
   async def test_a_picked_up_tip_is_on_the_shaft_and_not_in_the_spot(self):
     pipettes, rack, _ = await channels_over_a_rack()
@@ -2569,9 +2577,8 @@ class TestNestedTipRacksGroundTruth(unittest.IsolatedAsyncioTestCase):
   """The commands for Hamilton's tip racks match recorded runs.
 
   Each rack on the holders the recordings picked up from, with the channels and with the 96-head,
-  as recorded, but for `td`: the recordings carry `td1`, and PyLabRobot sends `td0`, letting the
-  firmware take the pick-up process from the tip type. Tip tracking is on, so each tip goes back
-  into its spot.
+  as recorded (`td1`, out of a rack, as PyLabRobot now sends it). Tip tracking is on, so each tip
+  goes back into its spot.
   """
 
   def setUp(self):
@@ -2639,7 +2646,7 @@ class TestNestedTipRacksGroundTruth(unittest.IsolatedAsyncioTestCase):
             sent,
             [
               f"C0TT{tt}{definition}",
-              f"C0TPxp{xp}yp{yp}tm1 1 1 1 1 1 1 1{tt}tp{tp}tz1840th{th}td0",
+              f"C0TPxp{xp}yp{yp}tm1 1 1 1 1 1 1 1{tt}tp{tp}tz1840th{th}td1",
               f"C0TRxp{xp}yp{yp}tm1 1 1 1 1 1 1 1{drop}th{th}te{th}ti1",
               f"C0EPxs{xs}xd0yh{a1_y[size]}{tt}wu0za1840zh2450ze2450",
               f"C0ERxs{xs}xd0yh{a1_y[size]}za1840zh2450ze2450",
@@ -2712,7 +2719,7 @@ class TestNestedTipRacksGroundTruth(unittest.IsolatedAsyncioTestCase):
           sent,
           [
             f"C0TT{tt}{definition}",
-            f"C0TPxp{xp}yp{yp}tm1 1 1 1 1 1 1 1{tt}tp{tp}tz2164th{th}td0",
+            f"C0TPxp{xp}yp{yp}tm1 1 1 1 1 1 1 1{tt}tp{tp}tz2164th{th}td1",
             f"C0TRxp{xp}yp{yp}tm1 1 1 1 1 1 1 1{drop}th{th}te{th}ti1",
             f"C0EPxs{xs}xd0yh{a1_y}{tt}wu0za2164zh2450ze2450",
             f"C0ERxs{xs}xd0yh{a1_y}za2164zh2450ze2450",
@@ -2774,7 +2781,7 @@ class TestNestedTipRacksGroundTruth(unittest.IsolatedAsyncioTestCase):
           sent,
           [
             f"C0TT{tt}{definition}",
-            f"C0TPxp{xp}yp{yp}tm1 1 1 1 1 1 1 1{tt}tp{tp}tz2162th{th}td0",
+            f"C0TPxp{xp}yp{yp}tm1 1 1 1 1 1 1 1{tt}tp{tp}tz2162th{th}td1",
             f"C0TRxp{xp}yp{yp}tm1 1 1 1 1 1 1 1{drop}th{th}te{th}ti1",
             f"C0EPxs{xs}xd0yh{a1_y}{tt}wu0za2162zh2450ze2450",
             f"C0ERxs{xs}xd0yh{a1_y}za2162zh2450ze2450",
