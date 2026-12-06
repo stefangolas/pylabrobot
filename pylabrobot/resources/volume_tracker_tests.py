@@ -79,3 +79,66 @@ class TestVolumeTracker(unittest.TestCase):
     tracker.remove_liquid(volume=20)
     tracker.rollback()
     self.assertEqual(seen, [40, 60])
+
+
+class TestComposition(unittest.TestCase):
+  """Well-mixed composition: empty means not known, otherwise it sums to the volume."""
+
+  def test_set_composition_is_absolute_and_sets_the_volume(self):
+    t = VolumeTracker(thing="w", max_volume=100, initial_volume=10)
+    t.set_composition({"buffer": 30, "enzyme": 10})
+    self.assertEqual(t.get_used_volume(), 40)
+    self.assertEqual(t.get_composition(), {"buffer": 30, "enzyme": 10})
+    t.set_composition({"buffer": 5})
+    self.assertEqual((t.get_used_volume(), t.get_composition()), (5, {"buffer": 5}))
+
+  def test_removal_takes_every_liquid_in_proportion(self):
+    t = VolumeTracker(thing="w", max_volume=100)
+    t.set_composition({"buffer": 30, "enzyme": 10})
+    t.remove_liquid(20)
+    self.assertAlmostEqual(t.get_composition()["buffer"], 15)
+    self.assertAlmostEqual(t.get_composition()["enzyme"], 5)
+
+  def test_a_named_addition_keeps_it_known_an_unnamed_one_does_not(self):
+    t = VolumeTracker(thing="w", max_volume=100)
+    t.add_liquid(10, liquid="buffer")
+    t.add_liquid(5, liquid="enzyme")
+    self.assertEqual(t.get_composition(), {"buffer": 10, "enzyme": 5})
+    t.add_liquid(5)
+    self.assertEqual((t.get_used_volume(), t.get_composition()), (20, {}))
+    t.add_liquid(5, liquid="buffer")  # once unknown, it stays unknown until set
+    self.assertEqual(t.get_composition(), {})
+
+  def test_volume_without_names_is_not_a_known_composition(self):
+    t = VolumeTracker(thing="w", max_volume=100, initial_volume=10)
+    t.add_liquid(5, liquid="buffer")
+    self.assertEqual(t.get_composition(), {})
+
+  def test_rollback_commit_and_serialization_carry_it(self):
+    t = VolumeTracker(thing="w", max_volume=100)
+    t.set_composition({"buffer": 40})
+    t.add_liquid(10, liquid="enzyme")
+    t.rollback()
+    self.assertEqual(t.get_composition(), {"buffer": 40})
+    t.add_liquid(10, liquid="enzyme")
+    t.commit()
+    u = VolumeTracker(thing="x", max_volume=1)
+    u.load_state(t.serialize())
+    self.assertEqual(u.get_composition(), {"buffer": 40, "enzyme": 10})
+    u.load_state({"volume": 3, "pending_volume": 3, "thing": "w", "max_volume": 100})  # older state
+    self.assertEqual(u.get_composition(), {})
+
+  def test_set_volume_scales_a_known_composition(self):
+    t = VolumeTracker(thing="w", max_volume=100)
+    t.set_composition({"buffer": 30, "enzyme": 10})
+    t.set_volume(20)
+    self.assertEqual(t.get_composition(), {"buffer": 15, "enzyme": 5})
+
+  def test_get_liquids_reads_the_composition(self):
+    from pylabrobot.resources.liquid import Liquid
+    t = VolumeTracker(thing="w", max_volume=100)
+    with self.assertWarns(DeprecationWarning):
+      t.set_liquids([(Liquid.WATER, 30), (Liquid.DMSO, 10)])
+    self.assertEqual(t.get_composition(), {"WATER": 30, "DMSO": 10})
+    with self.assertWarns(DeprecationWarning):
+      self.assertEqual(t.get_liquids(4), [("WATER", 3), ("DMSO", 1)])
