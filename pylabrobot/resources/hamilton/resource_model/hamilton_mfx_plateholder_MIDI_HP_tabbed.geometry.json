@@ -1,34 +1,51 @@
 {
- "model": "hamilton_mfx_plateholder_MIDI_HP_tabbed",
- "units": "m",
- "up": "Z",
- "sources": {
-  "6600518-01.x": "8a25362dafa58c744a6a4161c7e661ed027063c92bd4b6e5705430a34250e64b"
- },
- "source_dir": "C:\\Users\\stefa\\plr-viz3d-scratch\\hamilton_library\\tools\\mfx_extracted",
- "transform_mm": {
-  "axes": "source (x, y-up, z) -> (x, z, y), winding reversed",
-  "translation": [
-   67.5,
-   47.0,
-   -0.2
-  ]
- },
- "bounds_mm": [
-  [
-   0.236,
-   -0.185,
-   -0.2
+  "model": "hamilton_mfx_plateholder_MIDI_HP_tabbed",
+  "units": "m",
+  "up": "Z",
+  "bounds_mm": [
+    [
+      0.24,
+      -0.19,
+      -0.2
+    ],
+    [
+      134.76,
+      94.19,
+      87.05
+    ]
   ],
-  [
-   134.764,
-   94.185,
-   87.302
-  ]
- ],
- "triangles_by_finish": {
-  "black_anodized_carrier": 6064,
-  "machined_aluminum": 336
- },
- "notes": "Geometry as authored by Hamilton, split by source mesh; normals from the source. Finishes are visual estimates."
+  "drawn_by": "plr_drawn/models.py:hamilton_mfx_plateholder_MIDI_HP_tabbed",
+  "dimensions": null,
+  "reference_sha256": "651c32a4bc151d1220bf424a13f059416c1e61aea97654492fa9a77467f7d579",
+  "sha256": "e004f019f7ce9225732e5bb82df7568049ec01d3406b4fcd0819f2e96f9daf8e",
+  "check": {
+    "pitch_mm": 0.31,
+    "tolerance_mm": 0.5,
+    "original_mm3": 152800.2,
+    "drawing_mm3": 153144.6,
+    "iou": 0.9915,
+    "missing_mm3": 484.1,
+    "extra_mm3": 828.5,
+    "missing_beyond_tol_mm3": 182.8,
+    "extra_beyond_tol_mm3": 443.5,
+    "beyond_tol_pct_of_original": 0.41,
+    "surface": {
+      "pitch_mm": 0.31,
+      "tolerance_mm": 0.5,
+      "allowance_mm": 0.0,
+      "original_surface_mm2": 54004.8,
+      "drawing_surface_mm2": 53674.3,
+      "missing_surface_mm2": 1221.1,
+      "extra_surface_mm2": 1050.9,
+      "missing_pct_of_original_surface": 2.26,
+      "extra_pct_of_drawing_surface": 1.96
+    },
+    "explained": [],
+    "judged_by": "volume",
+    "unexplained_missing_mm3": 182.8,
+    "unexplained_extra_mm3": 443.5,
+    "unexplained_pct": 0.41,
+    "watertight": true,
+    "triangles": 5918
+  }
 }

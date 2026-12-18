@@ -1,34 +1,63 @@
 {
- "model": "hamilton_hhs_nest_flat_dwp",
- "units": "m",
- "up": "Z",
- "sources": {
-  "HHS_FlatDWP.x": "168b9c857a4f255687ea4181c09a7d6fcca3bc457d580760cd3219bd2e46c1b6"
- },
- "source_dir": "C:\\Users\\stefa\\plr-viz3d-scratch\\hamilton_library\\tools\\mfx_extracted",
- "transform_mm": {
-  "axes": "source (x, y-up, z) -> (x, z, y), winding reversed",
-  "translation": [
-   73.56,
-   52.36,
-   -62.9
-  ]
- },
- "bounds_mm": [
-  [
-   2.31,
-   5.36,
-   0.0
+  "model": "hamilton_hhs_nest_flat_dwp",
+  "units": "m",
+  "up": "Z",
+  "bounds_mm": [
+    [
+      2.31,
+      5.36,
+      0.0
+    ],
+    [
+      144.36,
+      99.36,
+      13.0
+    ]
   ],
-  [
-   144.36,
-   99.36,
-   13.0
-  ]
- ],
- "triangles_by_finish": {
-  "dark_anodized": 40,
-  "satin_aluminum": 10
- },
- "notes": "Geometry as authored by Hamilton, split by source mesh; normals from the source. Finishes are visual estimates."
+  "drawn_by": "plr_drawn/models.py:hamilton_hhs_nest_flat_dwp",
+  "dimensions": "Block: 6 wide along -X (X 2.31..8.31, Y 5.36..99.36), with corner pieces to X 17.31 whose\ninner corners are chamfered (to Y 12.86 and 91.86 at X 11.88).",
+  "reference_sha256": "4135cd2885ba910d6a9a080521958b827cb7ad12961b87480da9ec964aa0dc65",
+  "sha256": "9786d3446e86d88a8da456113f29f5e15cc7c5328df3593d94cbc6889b9ea5e4",
+  "check": {
+    "pitch_mm": 0.2,
+    "tolerance_mm": 0.5,
+    "original_mm3": 3029.8,
+    "drawing_mm3": 16457.4,
+    "iou": 0.1833,
+    "missing_mm3": 10.7,
+    "extra_mm3": 13438.3,
+    "missing_beyond_tol_mm3": 0.0,
+    "extra_beyond_tol_mm3": 7454.7,
+    "beyond_tol_pct_of_original": 246.05,
+    "surface": {
+      "pitch_mm": 0.2,
+      "tolerance_mm": 0.5,
+      "allowance_mm": 0.5,
+      "original_surface_mm2": 15149.0,
+      "drawing_surface_mm2": 28875.0,
+      "missing_surface_mm2": 0.0,
+      "extra_surface_mm2": 1426.0,
+      "missing_pct_of_original_surface": 0.0,
+      "extra_pct_of_drawing_surface": 4.94
+    },
+    "explained": [
+      {
+        "why": "the clamp block's outer -X face, which the original leaves open (it faces the heater shaker); a solid must close it",
+        "box": [
+          1.5,
+          4.5,
+          -0.5,
+          3.5,
+          100.5,
+          13.5
+        ],
+        "missing_mm2": 0.0,
+        "extra_mm2": 1145.6
+      }
+    ],
+    "judged_by": "surface: the nest plate is a single sheet (drawn 0.5) and the block an open shell",
+    "unexplained_pct": 0.97,
+    "watertight": true,
+    "triangles": 80
+  }
 }

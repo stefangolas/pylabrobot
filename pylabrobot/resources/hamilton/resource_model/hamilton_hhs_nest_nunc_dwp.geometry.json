@@ -1,34 +1,76 @@
 {
- "model": "hamilton_hhs_nest_nunc_dwp",
- "units": "m",
- "up": "Z",
- "sources": {
-  "HHS_DWP_Nunc.x": "93b432c2ffa9143d078ed7cba086055d884311d402ef0f072b1a457526f15916"
- },
- "source_dir": "C:\\Users\\stefa\\plr-viz3d-scratch\\hamilton_library\\tools\\mfx_extracted",
- "transform_mm": {
-  "axes": "source (x, y-up, z) -> (x, z, y), winding reversed",
-  "translation": [
-   73.56,
-   52.36,
-   -62.9
-  ]
- },
- "bounds_mm": [
-  [
-   2.31,
-   5.36,
-   -1.6
+  "model": "hamilton_hhs_nest_nunc_dwp",
+  "units": "m",
+  "up": "Z",
+  "bounds_mm": [
+    [
+      2.31,
+      5.36,
+      -1.6
+    ],
+    [
+      144.36,
+      99.36,
+      29.5
+    ]
   ],
-  [
-   144.36,
-   99.36,
-   29.5
-  ]
- ],
- "triangles_by_finish": {
-  "dark_anodized": 5182,
-  "machined_aluminum": 164
- },
- "notes": "Geometry as authored by Hamilton, split by source mesh; normals from the source. Finishes are visual estimates."
+  "drawn_by": "plr_drawn/models.py:hamilton_hhs_nest_nunc_dwp",
+  "dimensions": "The heater shaker's nest for Nunc deep-well plates: the nest sheet (a single sheet at Z 0,\ndrawn 0.25 thick) with a 0.5 wide rim around the adapter (X 12.06..135.06, Y 8.36..96.36, r8,\nZ -1.6..0), the clamp block (the MTP nest's), and on a base (X 16.56..130.56, Y 13.86..90.86, corners chamfered 4, Z 0..2.5,\nnotched 2.9 wide and 5 deep at each well column along Y and at three places along each X\nside, the notches cut through the posts) the posts that stand between the wells to Z 29.5: the base's outline less 96 circles\nr5.25 on the wells' 9 mm grid (A1 at X 24.11, Y 83.85), the side slots cut through.",
+  "reference_sha256": "9103147d41094c56cd49aaf0c8d37b24f882939da2b3a17ebf4cfacc719ed06a",
+  "sha256": "6001d550af8851b5bb3bf18b5b66d809d90bd5197bcb792db2d311a3eb5f9d3f",
+  "check": {
+    "pitch_mm": 0.23,
+    "tolerance_mm": 0.5,
+    "original_mm3": 16137.5,
+    "drawing_mm3": 91153.4,
+    "iou": 0.1643,
+    "missing_mm3": 998.2,
+    "extra_mm3": 76014.2,
+    "missing_beyond_tol_mm3": 0.0,
+    "extra_beyond_tol_mm3": 55318.2,
+    "beyond_tol_pct_of_original": 342.79,
+    "surface": {
+      "pitch_mm": 0.23,
+      "tolerance_mm": 0.5,
+      "allowance_mm": 0.0,
+      "original_surface_mm2": 70162.9,
+      "drawing_surface_mm2": 83717.2,
+      "missing_surface_mm2": 317.3,
+      "extra_surface_mm2": 12303.8,
+      "missing_pct_of_original_surface": 0.45,
+      "extra_pct_of_drawing_surface": 14.7
+    },
+    "explained": [
+      {
+        "why": "the clamp block's outer -X face, which the original leaves open (it faces the heater shaker); a solid must close it",
+        "box": [
+          1.5,
+          4.5,
+          -0.5,
+          3.5,
+          100.5,
+          13.5
+        ],
+        "missing_mm2": 7.8,
+        "extra_mm2": 1220.4
+      },
+      {
+        "why": "the adapter plate's bottom face, which the original leaves open",
+        "box": [
+          11.0,
+          7.0,
+          -2.2,
+          136.0,
+          97.5,
+          -1.3
+        ],
+        "missing_mm2": 0.0,
+        "extra_mm2": 10611.2
+      }
+    ],
+    "judged_by": "surface: an open shell: the nest's parts have no bottom faces where they meet",
+    "unexplained_pct": 0.56,
+    "watertight": true,
+    "triangles": 8240
+  }
 }

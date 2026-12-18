@@ -43,7 +43,7 @@ class HPTabbedCarrierTests(unittest.TestCase):
         self.assertAlmostEqual((lo[0] + hi[0]) / 2, 67.5, delta=0.01)
         self.assertAlmostEqual((lo[1] + hi[1]) / 2, 47.0, delta=0.01)
         self.assertAlmostEqual(lo[2], -0.2, delta=0.01)
-        self.assertAlmostEqual(hi[2], top, delta=0.01)
+        self.assertAlmostEqual(hi[2], top, delta=0.5)  # drawn: the tabs within half a millimetre
 
 
 if __name__ == "__main__":

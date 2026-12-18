@@ -1,34 +1,63 @@
 {
- "model": "hamilton_hhs_nest_flat_mtp",
- "units": "m",
- "up": "Z",
- "sources": {
-  "HHS_FlatMTP.x": "36bc85489e84f2fd2001034b28819b74149509be06a05d0bbb12e725633c345a"
- },
- "source_dir": "C:\\Users\\stefa\\plr-viz3d-scratch\\hamilton_library\\tools\\mfx_extracted",
- "transform_mm": {
-  "axes": "source (x, y-up, z) -> (x, z, y), winding reversed",
-  "translation": [
-   73.56,
-   52.36,
-   -91.9
-  ]
- },
- "bounds_mm": [
-  [
-   2.31,
-   5.36,
-   0.0
+  "model": "hamilton_hhs_nest_flat_mtp",
+  "units": "m",
+  "up": "Z",
+  "bounds_mm": [
+    [
+      2.31,
+      5.36,
+      0.0
+    ],
+    [
+      144.36,
+      99.36,
+      13.0
+    ]
   ],
-  [
-   144.36,
-   99.36,
-   13.0
-  ]
- ],
- "triangles_by_finish": {
-  "machined_aluminum": 10,
-  "dark_anodized": 32
- },
- "notes": "Geometry as authored by Hamilton, split by source mesh; normals from the source. Finishes are visual estimates."
+  "drawn_by": "plr_drawn/models.py:hamilton_hhs_nest_flat_mtp",
+  "dimensions": "Block: 6 wide along -X, with square corner pieces to X 13.16 (Y 5.36..22.96, 81.76..99.36).",
+  "reference_sha256": "231082f02542ddacf38b756cbcddb5f1ed2f3c1c2aed701d02fa4883bbaedd2d",
+  "sha256": "7da63bc43b319985b1918491c3861389a0326b8c3071a5098bde0f10a06787a0",
+  "check": {
+    "pitch_mm": 0.2,
+    "tolerance_mm": 0.5,
+    "original_mm3": 3015.8,
+    "drawing_mm3": 17240.3,
+    "iou": 0.1734,
+    "missing_mm3": 23.0,
+    "extra_mm3": 14247.4,
+    "missing_beyond_tol_mm3": 0.0,
+    "extra_beyond_tol_mm3": 8287.8,
+    "beyond_tol_pct_of_original": 274.81,
+    "surface": {
+      "pitch_mm": 0.2,
+      "tolerance_mm": 0.5,
+      "allowance_mm": 0.5,
+      "original_surface_mm2": 15079.1,
+      "drawing_surface_mm2": 28659.0,
+      "missing_surface_mm2": 0.0,
+      "extra_surface_mm2": 1426.0,
+      "missing_pct_of_original_surface": 0.0,
+      "extra_pct_of_drawing_surface": 4.98
+    },
+    "explained": [
+      {
+        "why": "the clamp block's outer -X face, which the original leaves open (it faces the heater shaker); a solid must close it",
+        "box": [
+          1.5,
+          4.5,
+          -0.5,
+          3.5,
+          100.5,
+          13.5
+        ],
+        "missing_mm2": 0.0,
+        "extra_mm2": 1145.6
+      }
+    ],
+    "judged_by": "surface: the nest plate is a single sheet (drawn 0.5) and the block an open shell",
+    "unexplained_pct": 0.98,
+    "watertight": true,
+    "triangles": 72
+  }
 }

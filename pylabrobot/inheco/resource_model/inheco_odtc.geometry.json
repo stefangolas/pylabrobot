@@ -1,46 +1,51 @@
 {
- "model": "inheco_odtc",
- "derived_from": {
-  "path": "dist/inheco/odtc-motion/inheco_odtc_motion_prototype.glb",
-  "sha256": "450b0c746ea8f4c012e6921766ea7716469f798ec6663843d998fa558ca038c0"
- },
- "sha256": "4422093da2835186e8390801f02ee8425dc013e7b41061045b4f80e03d36befd",
- "units": "m",
- "up": "Z",
- "frame": "as the prototype: underside corner origin, +X across, +Y to the rear",
- "edit": {
-  "script": "96channelhead/fix_odtc_block.py",
-  "mesh": "body_source_0_0 only; every other accessor, node and animation byte-identical",
-  "why": "Hamilton's block is cosmetic (holes 8.2 deep, top Z 103.4); at Hamilton's validated plate seat a Bio-Rad HSP9601 sank 7.5 mm into it",
-  "block": {
-   "top_z_mm": 101.9,
-   "hole_floor_z_mm": 87.5,
-   "grid": "12 x 8 at 9.0 mm, A1 (28.5, 92.89) mm = Hamilton's grid centre",
-   "outline_mm": [
-    21.97,
-    134.03,
-    23.36,
-    99.48
-   ],
-   "hole": "cone = HSP9601 well outer wall + 0.3 mm clearance (Bio-Rad bulletin 5496; 0.18 mm walls)",
-   "sides": "solid walls from the hole floors to the top replace Hamilton's open sleeve-by-sleeve sides; the four half-cylinder locating bosses kept"
-  },
-  "references": {
-   "plate_seat_z_mm": 86.5,
-   "plate_seat_basis": "Hamilton MFX_CAR_ODTC_MTP.tml site 1_ODTC Z 94.5 less the 7T carrier's 8 mm plate",
-   "hsp": "Bio-Rad bulletin 5496: height 16.06, rim 0.58 above deck, well depth 14.81, wells 5.46 -> 2.64"
-  },
-  "estimate": "Inheco does not publish its block; the new block is fitted to the HSP at Hamilton's seat"
- },
- "validation": {
-  "other_accessors_identical": true,
-  "animations": [
-   "close_cover",
-   "open_cover"
+  "model": "inheco_odtc",
+  "units": "m",
+  "up": "Z",
+  "bounds_mm": [
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      156.0,
+      264.89,
+      129.4
+    ]
   ],
-  "nodes_identical": true,
-  "mesh0_normals_unit": true,
-  "hsp_vertices_over_block": 30720,
-  "hsp_vertices_clipping": 0
- }
+  "drawn_by": "plr_drawn/models.py:inheco_odtc",
+  "dimensions": "Open pose, mm. The 156 x 247.89 case steps from Z86 to 129 at Y132.89. The\n120-wide grille has 55 alternating ribs/recesses from Z2 to 86. A 17-long rear\nconnector is centred at X150, Z7.7. The plate ledges step at Z90/91 below\nthe 101.9 block. Its 12 x 8 tapered holes follow the corrected fork block,\nat 9 mm pitch, from Z87.5 (radius 1.68) to Z101.9 (radius 3.14).\nThe 9 mm cover slides in a pocket beneath the housing roof. Its 110 mm hidden\ncontinuation and the underside are estimates inherited from the motion prototype.\nLettering is independently typeset to the measured front and roof extents.",
+  "reference_sha256": "4422093da2835186e8390801f02ee8425dc013e7b41061045b4f80e03d36befd",
+  "sha256": "9773b825c5e5c694c58274ad7cb5d4a71a38fdf4b5f75a7efadbeed1d552d4c6",
+  "check": {
+    "pitch_mm": 0.52,
+    "tolerance_mm": 0.5,
+    "original_mm3": 4441892.8,
+    "drawing_mm3": 4440083.0,
+    "iou": 0.9992,
+    "missing_mm3": 2668.5,
+    "extra_mm3": 858.7,
+    "missing_beyond_tol_mm3": 2668.5,
+    "extra_beyond_tol_mm3": 858.7,
+    "beyond_tol_pct_of_original": 0.08,
+    "surface": {
+      "pitch_mm": 0.52,
+      "tolerance_mm": 0.5,
+      "allowance_mm": 0.0,
+      "original_surface_mm2": 228380.7,
+      "drawing_surface_mm2": 281523.7,
+      "missing_surface_mm2": 6744.3,
+      "extra_surface_mm2": 59887.4,
+      "missing_pct_of_original_surface": 2.95,
+      "extra_pct_of_drawing_surface": 21.27
+    },
+    "explained": [],
+    "judged_by": "volume",
+    "unexplained_missing_mm3": 2668.5,
+    "unexplained_extra_mm3": 858.7,
+    "unexplained_pct": 0.08,
+    "watertight": true,
+    "triangles": 15360
+  }
 }

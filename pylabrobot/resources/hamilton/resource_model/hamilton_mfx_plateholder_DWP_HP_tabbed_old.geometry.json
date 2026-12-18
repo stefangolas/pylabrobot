@@ -1,36 +1,51 @@
 {
- "model": "hamilton_mfx_plateholder_DWP_HP_tabbed_old",
- "units": "m",
- "up": "Z",
- "sources": {
-  "BracketShakerBase.x": "60779dca6e3dfea2e147f929dcd168358f34a9124df06b4364d57512ef9be097",
-  "9855301MFXHPDWPTAB.x": "4608ab8af38e0f19f6930aa0e35476991e5e96d822d6ab9b753987e739df7c75"
- },
- "source_dir": "C:\\Users\\stefa\\plr-viz3d-scratch\\hamilton_library\\tools\\mfx_extracted",
- "transform_mm": {
-  "axes": "source (x, y-up, z) -> (x, z, y), winding reversed",
-  "translation": [
-   0.0,
-   0.0,
-   0.0
-  ]
- },
- "bounds_mm": [
-  [
-   0.0,
-   0.0,
-   0.0
+  "model": "hamilton_mfx_plateholder_DWP_HP_tabbed_old",
+  "units": "m",
+  "up": "Z",
+  "bounds_mm": [
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      134.0,
+      100.0,
+      83.79
+    ]
   ],
-  [
-   134.0,
-   100.0,
-   84.04
-  ]
- ],
- "triangles_by_finish": {
-  "satin_aluminum": 24,
-  "machined_aluminum": 7328,
-  "black_anodized_carrier": 8672
- },
- "notes": "Geometry as authored by Hamilton, split by source mesh; normals from the source. Finishes are visual estimates."
+  "drawn_by": "plr_drawn/models.py:hamilton_mfx_plateholder_DWP_HP_tabbed_old",
+  "dimensions": "The older tabbed DWP holder (MFX module 65): on the module's two 10 mm base bars (X 0..10 and\n124..134), side frames X 0.73..8.64 / 125.36..133.27, Y 3.52..96.48 from Z 10.05, with a window\nY 12.91..87.09, Z 19.94..58.51 (corners r6) under a top bar to 65.92; the plate (X 0.06..133.94,\nY 4.09..95.91, r3.2) to 70.65, with its locating holes and a pocket to 69.6 at each corner\nholding a tab's foot; the four L tabs (walls 1.95) to 83.79, on triangular feet to 72.49.",
+  "reference_sha256": "397ac01fbc4b32fc7939143f102aad38f55f33adaa06f067644cf5da385d4529",
+  "sha256": "6c6d94a8f069a2e424ad1f6f3677e918cb18ade44dc5ac18f3dffa04b930e81c",
+  "check": {
+    "pitch_mm": 0.32,
+    "tolerance_mm": 0.5,
+    "original_mm3": 125840.0,
+    "drawing_mm3": 128739.5,
+    "iou": 0.9676,
+    "missing_mm3": 649.1,
+    "extra_mm3": 3548.6,
+    "missing_beyond_tol_mm3": 421.1,
+    "extra_beyond_tol_mm3": 45.7,
+    "beyond_tol_pct_of_original": 0.37,
+    "surface": {
+      "pitch_mm": 0.32,
+      "tolerance_mm": 0.5,
+      "allowance_mm": 0.0,
+      "original_surface_mm2": 52660.0,
+      "drawing_surface_mm2": 53069.1,
+      "missing_surface_mm2": 1267.3,
+      "extra_surface_mm2": 1935.6,
+      "missing_pct_of_original_surface": 2.41,
+      "extra_pct_of_drawing_surface": 3.65
+    },
+    "explained": [],
+    "judged_by": "volume",
+    "unexplained_missing_mm3": 421.1,
+    "unexplained_extra_mm3": 45.7,
+    "unexplained_pct": 0.37,
+    "watertight": true,
+    "triangles": 2768
+  }
 }

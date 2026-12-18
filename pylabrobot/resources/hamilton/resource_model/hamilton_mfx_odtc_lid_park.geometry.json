@@ -1,36 +1,63 @@
 {
- "model": "hamilton_mfx_odtc_lid_park",
- "units": "m",
- "up": "Z",
- "sources": {
-  "MFX_CAR_ODTC_MTP.hxx": "01836308c0b1ed5e151dd75870d9bd1d93cb4c13d90023426473c20424e95945"
- },
- "source_dir": "C:\\Users\\stefa\\plr-viz3d-scratch\\hamilton_library\\tools\\mfx_extracted",
- "transform_mm": {
-  "axes": "source (x, y-up, z) -> (x, z, y), winding reversed",
-  "translation": [
-   -11.25,
-   -8.0,
-   -8.0
-  ]
- },
- "bounds_mm": [
-  [
-   0.0,
-   0.0,
-   0.0
+  "model": "hamilton_mfx_odtc_lid_park",
+  "units": "m",
+  "up": "Z",
+  "bounds_mm": [
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      134.3,
+      100.0,
+      104.0
+    ]
   ],
-  [
-   134.3,
-   100.0,
-   104.0
-  ]
- ],
- "triangles_by_finish": {
-  "black_anodized_carrier": 928,
-  "satin_aluminum": 1054,
-  "dark_anodized": 984,
-  "machined_aluminum": 10
- },
- "notes": "Cut out of Hamilton's assembled ODTC carrier (triangles in front of the ODTC above the carrier plate); footprint corner at the carrier plate. Geometry as authored by Hamilton, split by source mesh; normals from the source. Finishes are visual estimates."
+  "drawn_by": "plr_drawn/models.py:hamilton_mfx_odtc_lid_park",
+  "dimensions": "The MFX ODTC lid park: on the module's 10 mm base bars, side frames X 0..8 / 126..134,\nY 3..97 from Z 10 to 94 with a window Y 12.5..87.5, Z 20..60 (corners r8); the plate (X 0..134,\nY 3..97, its Y edges set in to 11.5 / 88.5 over X 47..87) to 98; the rails that hold the lid,\nZ 98..104, along its edges; and a 0.3 plate on the +X side (Y 30..70, Z 73..81). Screw bores: r1.3 up the base bars at\nthe corners, r1.5 up the frames' feet with r2.27 hex nut pockets (Z 10..17.5), r1.35 down\nthrough the plate into the frames' tops.",
+  "reference_sha256": "23bfa6ab52521e98a0579ebc1c9bc6e0eb3cf83e528242afa9ec5fe6f874cf03",
+  "sha256": "a15497bc2b25c7c2896d87afb2cde92dab48c796d1bce0f9f3ffab23831a990e",
+  "check": {
+    "pitch_mm": 0.34,
+    "tolerance_mm": 0.5,
+    "original_mm3": 21360.9,
+    "drawing_mm3": 161240.3,
+    "iou": 0.1275,
+    "missing_mm3": 711.2,
+    "extra_mm3": 140590.7,
+    "missing_beyond_tol_mm3": 258.1,
+    "extra_beyond_tol_mm3": 119939.3,
+    "beyond_tol_pct_of_original": 562.7,
+    "surface": {
+      "pitch_mm": 0.34,
+      "tolerance_mm": 0.5,
+      "allowance_mm": 0.0,
+      "original_surface_mm2": 61379.3,
+      "drawing_surface_mm2": 62361.2,
+      "missing_surface_mm2": 469.1,
+      "extra_surface_mm2": 1856.4,
+      "missing_pct_of_original_surface": 0.76,
+      "extra_pct_of_drawing_surface": 2.98
+    },
+    "explained": [
+      {
+        "why": "the base bars' bottom faces, which the original leaves open; a solid must close them",
+        "box": [
+          -0.5,
+          -0.5,
+          -0.5,
+          134.5,
+          100.5,
+          0.5
+        ],
+        "missing_mm2": 0.0,
+        "extra_mm2": 1681.5
+      }
+    ],
+    "judged_by": "surface: an open shell: its bars and frames have no bottom faces, so it encloses nothing",
+    "unexplained_pct": 0.76,
+    "watertight": true,
+    "triangles": 5016
+  }
 }

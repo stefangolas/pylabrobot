@@ -1,48 +1,51 @@
 {
- "model": "thermo_TS_abgene_96_wellplate_800uL_Vb",
- "source": "C:\\Users\\stefa\\NGS-Protocols\\assets\\NGSStar\\KitProvider\\KitName\\Labware\\0.8 mL Abgene MIDI Plate.x",
- "source_sha256": "c5d956ed562ed937738be33efed7e4f5c22c397e37e81340076edf599876c389",
- "units": "m",
- "up": "Z",
- "frame": "PLR plate frame: origin at the front-left corner of the base plane, A1 at the back left",
- "transform_mm": {
-  "axes": "source (x, y-up, z) -> (x, z, y), winding reversed",
-  "translation": [
-   63.88,
-   42.74,
-   0.0
-  ]
- },
- "a1_source_mm": [
-  14.38,
-  74.24
- ],
- "a1_plr_mm": [
-  14.38,
-  74.24
- ],
- "bounds_mm": [
-  [
-   0.0,
-   -0.0,
-   0.13
+  "model": "thermo_TS_abgene_96_wellplate_800uL_Vb",
+  "units": "m",
+  "up": "Z",
+  "bounds_mm": [
+    [
+      0.0,
+      0.0,
+      0.13
+    ],
+    [
+      127.76,
+      85.48,
+      29.99
+    ]
   ],
-  [
-   127.76,
-   85.48,
-   29.985
-  ]
- ],
- "materials": [
-  {
-   "material": "natural_polypropylene",
-   "source_rgb": [
-    0.718,
-    0.718,
-    0.718
-   ],
-   "triangles": 126078
+  "drawn_by": "plr_drawn/models.py:thermo_TS_abgene_96_wellplate_800uL_Vb",
+  "dimensions": "127.76 x 85.48 foot to Z6.13, inset chamfered skirt to 29.83 and\n96 R4.5 wells on 9 mm pitch. Outer tip R1.33 Z2.99 to R4.5 at 6.83;\ninner tip R0.63 at 3.18, flaring to R3.66 at 6.96. Rim at 29.99.",
+  "reference_sha256": "ad6a4b5785e5b29269fb2fca9f53c13d86cc4345dac73c1a6b09ab0a690f3047",
+  "sha256": "f19e23731320f998063c69b879f6b19cc00b823f905193eb4456a84d43884b79",
+  "check": {
+    "pitch_mm": 0.22,
+    "tolerance_mm": 0.5,
+    "original_mm3": 115919.4,
+    "drawing_mm3": 116652.3,
+    "iou": 0.9893,
+    "missing_mm3": 256.9,
+    "extra_mm3": 989.8,
+    "missing_beyond_tol_mm3": 0.0,
+    "extra_beyond_tol_mm3": 206.4,
+    "beyond_tol_pct_of_original": 0.18,
+    "surface": {
+      "pitch_mm": 0.22,
+      "tolerance_mm": 0.5,
+      "allowance_mm": 0.0,
+      "original_surface_mm2": 181618.7,
+      "drawing_surface_mm2": 191441.7,
+      "missing_surface_mm2": 412.9,
+      "extra_surface_mm2": 4249.3,
+      "missing_pct_of_original_surface": 0.23,
+      "extra_pct_of_drawing_surface": 2.22
+    },
+    "explained": [],
+    "judged_by": "volume",
+    "unexplained_missing_mm3": 0.0,
+    "unexplained_extra_mm3": 206.4,
+    "unexplained_pct": 0.18,
+    "watertight": true,
+    "triangles": 49250
   }
- ],
- "notes": "Geometry as authored by Hamilton; normals from the source MeshNormals. Materials are visual estimates."
 }

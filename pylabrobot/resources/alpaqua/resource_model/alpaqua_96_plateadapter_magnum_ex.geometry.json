@@ -1,0 +1,51 @@
+{
+  "model": "alpaqua_96_plateadapter_magnum_ex",
+  "units": "m",
+  "up": "Z",
+  "bounds_mm": [
+    [
+      -1.55,
+      -1.88,
+      0.0
+    ],
+    [
+      129.32,
+      87.24,
+      35.88
+    ]
+  ],
+  "drawn_by": "plr_drawn/models.py:alpaqua_96_plateadapter_magnum_ex",
+  "dimensions": "127.76 x 85.6 base, Z0..13.32, floating plate Z14.99..21.65.\nR4.5 magnets on 9 mm pitch, Z18.78..28.78 with R2.46 bores from Z22.5.\nFour R3 posts support the plate and four 14 mm angle clips retain labware.",
+  "reference_sha256": "467dba9702ff756d5345e743c07fdf3fe5ade605599e60917130e5b4619f91a1",
+  "sha256": "07dee8a3c6d2080b00766e85a9f3b8162029356c1cb1d702ad83cfa566b7c89a",
+  "check": {
+    "pitch_mm": 0.23,
+    "tolerance_mm": 0.5,
+    "original_mm3": 261525.7,
+    "drawing_mm3": 261840.2,
+    "iou": 0.9981,
+    "missing_mm3": 92.7,
+    "extra_mm3": 407.2,
+    "missing_beyond_tol_mm3": 0.0,
+    "extra_beyond_tol_mm3": 12.9,
+    "beyond_tol_pct_of_original": 0.0,
+    "surface": {
+      "pitch_mm": 0.23,
+      "tolerance_mm": 0.5,
+      "allowance_mm": 0.0,
+      "original_surface_mm2": 86843.5,
+      "drawing_surface_mm2": 90433.4,
+      "missing_surface_mm2": 5.8,
+      "extra_surface_mm2": 1457.4,
+      "missing_pct_of_original_surface": 0.01,
+      "extra_pct_of_drawing_surface": 1.61
+    },
+    "explained": [],
+    "judged_by": "volume",
+    "unexplained_missing_mm3": 0.0,
+    "unexplained_extra_mm3": 12.9,
+    "unexplained_pct": 0.0,
+    "watertight": true,
+    "triangles": 25816
+  }
+}

@@ -1,34 +1,51 @@
 {
- "model": "hamilton_cpac_tube_block_2mL",
- "units": "m",
- "up": "Z",
- "sources": {
-  "CPACTubeModule.x": "ac7418c85ee8587ae2b0f691707af41d23c1e3a003672d3e0e911831924badf2"
- },
- "source_dir": "C:\\Users\\stefa\\plr-viz3d-scratch\\hamilton_library\\tools\\mfx_extracted",
- "transform_mm": {
-  "axes": "source (x, y-up, z) -> (x, z, y), winding reversed",
-  "translation": [
-   63.88,
-   42.74,
-   0.0
-  ]
- },
- "bounds_mm": [
-  [
-   -3.37,
-   -9.206,
-   -0.034
+  "model": "hamilton_cpac_tube_block_2mL",
+  "units": "m",
+  "up": "Z",
+  "bounds_mm": [
+    [
+      -3.37,
+      -9.206,
+      -0.034
+    ],
+    [
+      131.13,
+      94.49,
+      41.074
+    ]
   ],
-  [
-   131.13,
-   94.49,
-   41.074
-  ]
- ],
- "triangles_by_finish": {
-  "dark_anodized": 1988,
-  "machined_aluminum": 20
- },
- "notes": "Geometry as authored by Hamilton, split by source mesh; normals from the source. Finishes are visual estimates."
+  "drawn_by": "plr_drawn/models.py:hamilton_cpac_tube_block_2mL",
+  "dimensions": "134.5 x 103.5 machined base rises to Z33.64 and bevels to Z36.47.\nThe anodized cover is an open sheet assembly. The deck at Z41.061 carries\n24 shallow elliptical cups (radii 6.725 and 6.555, floors Z35.461) on an\n18.342 x 17.877 grid. Its lower return ends at Y86.24, short of the rear\nedge at Y91.903. Sheet thickness is estimated at 0.20 mm from the step\nbetween the lower return and cup floors. The full-width edge rolls have\nelliptical sections 5.0 wide and 5.8 high, including two at the front.",
+  "reference_sha256": "dc65accdaa36c27ac46b247b9b413fbb822416d43cb7270dfc3399b0f846160d",
+  "sha256": "8333c0b3de854cee17a2f2d173bdf173e1933cf780774b34a126bb285939447f",
+  "check": {
+    "pitch_mm": 0.26,
+    "tolerance_mm": 0.5,
+    "original_mm3": 520743.4,
+    "drawing_mm3": 524271.9,
+    "iou": 0.9919,
+    "missing_mm3": 371.5,
+    "extra_mm3": 3900.0,
+    "missing_beyond_tol_mm3": 0.0,
+    "extra_beyond_tol_mm3": 82.2,
+    "beyond_tol_pct_of_original": 0.02,
+    "surface": {
+      "pitch_mm": 0.26,
+      "tolerance_mm": 0.5,
+      "allowance_mm": 0.0,
+      "original_surface_mm2": 66039.3,
+      "drawing_surface_mm2": 78918.2,
+      "missing_surface_mm2": 0.0,
+      "extra_surface_mm2": 316.2,
+      "missing_pct_of_original_surface": 0.0,
+      "extra_pct_of_drawing_surface": 0.4
+    },
+    "explained": [],
+    "judged_by": "volume",
+    "unexplained_missing_mm3": 0.0,
+    "unexplained_extra_mm3": 82.2,
+    "unexplained_pct": 0.02,
+    "watertight": true,
+    "triangles": 10828
+  }
 }

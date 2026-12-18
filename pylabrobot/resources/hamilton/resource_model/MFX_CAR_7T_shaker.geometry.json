@@ -1,34 +1,51 @@
 {
- "model": "MFX_CAR_7T_shaker",
- "units": "m",
- "up": "Z",
- "sources": {
-  "MFX_CAR_7T_XXX_A00.x": "1f6895727801bec447a529e61852b804826eff979aecb2606f01883d1dd03415"
- },
- "source_dir": "C:\\Users\\stefa\\plr-viz3d-scratch\\hamilton_library\\tools\\mfx_extracted",
- "transform_mm": {
-  "axes": "source (x, y-up, z) -> (x, z, y), winding reversed",
-  "translation": [
-   1.5,
-   0.0,
-   0.0
-  ]
- },
- "bounds_mm": [
-  [
-   1.5,
-   0.0,
-   0.0
+  "model": "MFX_CAR_7T_shaker",
+  "units": "m",
+  "up": "Z",
+  "bounds_mm": [
+    [
+      1.5,
+      0.0,
+      0.0
+    ],
+    [
+      156.0,
+      526.5,
+      21.5
+    ]
   ],
-  [
-   156.0,
-   526.5,
-   21.5
-  ]
- ],
- "triangles_by_finish": {
-  "black_anodized_carrier": 34,
-  "machined_aluminum": 34
- },
- "notes": "Geometry as authored by Hamilton, split by source mesh; normals from the source. Finishes are visual estimates."
+  "drawn_by": "plr_drawn/models.py:MFX_CAR_7T_shaker",
+  "dimensions": "The shaker carrier's 8 mm plate (X 1.5..156, Y 0..499) and the bent tab at its back: a 1.5 mm\nupright at Y 482..483.5 and a 1.5 mm top reaching to Y 526.5, notched X 41.5..45.5 from Y 520.5.",
+  "reference_sha256": "02d3cb652135c8bc784fbe7bede01384c6c19eb3e32c8c235e0b52323018be92",
+  "sha256": "3b0779839d837303d195e2c6ed1566929eaf95d5815038e92aef0e0fe4ba7741",
+  "check": {
+    "pitch_mm": 0.38,
+    "tolerance_mm": 0.5,
+    "original_mm3": 647567.1,
+    "drawing_mm3": 647549.7,
+    "iou": 1.0,
+    "missing_mm3": 17.4,
+    "extra_mm3": 0.0,
+    "missing_beyond_tol_mm3": 0.0,
+    "extra_beyond_tol_mm3": 0.0,
+    "beyond_tol_pct_of_original": 0.0,
+    "surface": {
+      "pitch_mm": 0.38,
+      "tolerance_mm": 0.5,
+      "allowance_mm": 0.0,
+      "original_surface_mm2": 166619.3,
+      "drawing_surface_mm2": 166573.5,
+      "missing_surface_mm2": 0.0,
+      "extra_surface_mm2": 0.0,
+      "missing_pct_of_original_surface": 0.0,
+      "extra_pct_of_drawing_surface": 0.0
+    },
+    "explained": [],
+    "judged_by": "volume",
+    "unexplained_missing_mm3": 0.0,
+    "unexplained_extra_mm3": 0.0,
+    "unexplained_pct": 0.0,
+    "watertight": true,
+    "triangles": 62
+  }
 }

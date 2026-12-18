@@ -1,34 +1,76 @@
 {
- "model": "hamilton_hhs_nest_pcr96_abi",
- "units": "m",
- "up": "Z",
- "sources": {
-  "HHSPCR96ABI.x": "ce165b3f64fa17b4f7f137eeab445fdca0365428d583ac70abf294fbf54f393a"
- },
- "source_dir": "C:\\Users\\stefa\\plr-viz3d-scratch\\hamilton_library\\tools\\mfx_extracted",
- "transform_mm": {
-  "axes": "source (x, y-up, z) -> (x, z, y), winding reversed",
-  "translation": [
-   73.56,
-   52.36,
-   -62.9
-  ]
- },
- "bounds_mm": [
-  [
-   2.31,
-   5.36,
-   0.0
+  "model": "hamilton_hhs_nest_pcr96_abi",
+  "units": "m",
+  "up": "Z",
+  "bounds_mm": [
+    [
+      2.31,
+      5.36,
+      -0.25
+    ],
+    [
+      144.36,
+      99.36,
+      13.0
+    ]
   ],
-  [
-   144.36,
-   99.36,
-   13.0
-  ]
- ],
- "triangles_by_finish": {
-  "dark_anodized": 12026,
-  "satin_aluminum": 16
- },
- "notes": "Geometry as authored by Hamilton, split by source mesh; normals from the source. Finishes are visual estimates."
+  "drawn_by": "plr_drawn/models.py:hamilton_hhs_nest_pcr96_abi",
+  "dimensions": "A 110.5 x 74.5 x 10 block on the notched nest sheet. The 96 dimples on\n9 mm pitch start at Z3.98, reach R1.7 at Z5 and flare at 45 degrees above\nZ5.7. The diagonal-ended DWP clamp reaches Z13.",
+  "reference_sha256": "aa79eb676e3f502137176863123f5d9a9d0d0a51294de8dd854a8f0adef963f2",
+  "sha256": "2ae401bbfe917e9ecba71e69dd6e2ebf0abebe353b6c0cef4aabb4efbfa0c5df",
+  "check": {
+    "pitch_mm": 0.2,
+    "tolerance_mm": 0.5,
+    "original_mm3": 5390.7,
+    "drawing_mm3": 76886.6,
+    "iou": 0.0684,
+    "missing_mm3": 121.0,
+    "extra_mm3": 71617.0,
+    "missing_beyond_tol_mm3": 0.0,
+    "extra_beyond_tol_mm3": 62599.0,
+    "beyond_tol_pct_of_original": 1161.24,
+    "surface": {
+      "pitch_mm": 0.2,
+      "tolerance_mm": 0.5,
+      "allowance_mm": 0.0,
+      "original_surface_mm2": 26953.5,
+      "drawing_surface_mm2": 40647.3,
+      "missing_surface_mm2": 147.2,
+      "extra_surface_mm2": 9623.2,
+      "missing_pct_of_original_surface": 0.55,
+      "extra_pct_of_drawing_surface": 23.67
+    },
+    "explained": [
+      {
+        "why": "the clamp block's outer -X face, which the original leaves open (it faces the heater shaker); a solid must close it",
+        "box": [
+          1.5,
+          4.5,
+          -0.5,
+          3.5,
+          100.5,
+          13.5
+        ],
+        "missing_mm2": 5.9,
+        "extra_mm2": 1226.6
+      },
+      {
+        "why": "The solid closes the underside of the dimple array. The coincident sheet is internal in the reference surface comparison.",
+        "box": [
+          18.3,
+          15.1,
+          -0.4,
+          128.82,
+          89.62,
+          0.01
+        ],
+        "missing_mm2": 0.0,
+        "extra_mm2": 8066.6
+      }
+    ],
+    "judged_by": "surface: an open shell: the nest's parts have no bottom faces where they meet",
+    "unexplained_pct": 0.81,
+    "watertight": true,
+    "triangles": 21748
+  }
 }

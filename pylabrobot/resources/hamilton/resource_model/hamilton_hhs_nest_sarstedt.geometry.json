@@ -1,34 +1,76 @@
 {
- "model": "hamilton_hhs_nest_sarstedt",
- "units": "m",
- "up": "Z",
- "sources": {
-  "HHS_Sarstedt.x": "557fae138cd6b062a37bbede086a8afd51310c86bb325404be5b626790ad10b5"
- },
- "source_dir": "C:\\Users\\stefa\\plr-viz3d-scratch\\hamilton_library\\tools\\mfx_extracted",
- "transform_mm": {
-  "axes": "source (x, y-up, z) -> (x, z, y), winding reversed",
-  "translation": [
-   73.56,
-   52.36,
-   -62.9
-  ]
- },
- "bounds_mm": [
-  [
-   2.31,
-   5.36,
-   0.0
+  "model": "hamilton_hhs_nest_sarstedt",
+  "units": "m",
+  "up": "Z",
+  "bounds_mm": [
+    [
+      2.31,
+      5.36,
+      -0.25
+    ],
+    [
+      144.36,
+      99.36,
+      21.4
+    ]
   ],
-  [
-   144.36,
-   99.36,
-   21.4
-  ]
- ],
- "triangles_by_finish": {
-  "dark_anodized": 9118,
-  "satin_aluminum": 44
- },
- "notes": "Geometry as authored by Hamilton, split by source mesh; normals from the source. Finishes are visual estimates."
+  "drawn_by": "plr_drawn/models.py:hamilton_hhs_nest_sarstedt",
+  "dimensions": "48 blind tapered bores in a 123 x 88 x 21.4 block with R8 corners. The bores\nopen from a rounded tip at Z1.66 to radius 5.34. Two 12 x 15 R5 pockets stop\nat Z2.4. A thin perimeter sheet and square-ended MTP clamp support the block.",
+  "reference_sha256": "6303450b7cad20557bfb1263ae430fe433a98cca36c3be452f18801a63e5eac4",
+  "sha256": "bcafc077797132fc7d54191ddddb40478d51eadf2f33c722d389400d3b685efe",
+  "check": {
+    "pitch_mm": 0.21,
+    "tolerance_mm": 0.5,
+    "original_mm3": 10842.7,
+    "drawing_mm3": 196742.3,
+    "iou": 0.0518,
+    "missing_mm3": 616.7,
+    "extra_mm3": 186516.3,
+    "missing_beyond_tol_mm3": 0.0,
+    "extra_beyond_tol_mm3": 166590.4,
+    "beyond_tol_pct_of_original": 1536.43,
+    "surface": {
+      "pitch_mm": 0.21,
+      "tolerance_mm": 0.5,
+      "allowance_mm": 0.0,
+      "original_surface_mm2": 51632.1,
+      "drawing_surface_mm2": 65607.1,
+      "missing_surface_mm2": 195.5,
+      "extra_surface_mm2": 12101.1,
+      "missing_pct_of_original_surface": 0.38,
+      "extra_pct_of_drawing_surface": 18.44
+    },
+    "explained": [
+      {
+        "why": "the clamp block's outer -X face, which the original leaves open (it faces the heater shaker); a solid must close it",
+        "box": [
+          1.5,
+          4.5,
+          -0.5,
+          3.5,
+          100.5,
+          13.5
+        ],
+        "missing_mm2": 6.4,
+        "extra_mm2": 1232.1
+      },
+      {
+        "why": "The solid closes the open bottom of the Sarstedt block.",
+        "box": [
+          11.8,
+          8.0,
+          -0.3,
+          135.4,
+          96.7,
+          0.3
+        ],
+        "missing_mm2": 0.0,
+        "extra_mm2": 10554.1
+      }
+    ],
+    "judged_by": "surface: an open shell: the nest's parts have no bottom faces where they meet",
+    "unexplained_pct": 0.48,
+    "watertight": true,
+    "triangles": 19364
+  }
 }

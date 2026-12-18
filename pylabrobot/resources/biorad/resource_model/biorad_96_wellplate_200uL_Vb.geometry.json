@@ -1,0 +1,51 @@
+{
+  "model": "biorad_96_wellplate_200uL_Vb",
+  "units": "m",
+  "up": "Z",
+  "bounds_mm": [
+    [
+      0.35,
+      -0.1,
+      -0.05
+    ],
+    [
+      128.11,
+      85.38,
+      16.37
+    ]
+  ],
+  "drawn_by": "plr_drawn/models.py:biorad_96_wellplate_200uL_Vb",
+  "dimensions": "Foot 127.76 x 85.48 at Z-0.05..2.45, chamfered case to Z16.04,\ntapered underside opening. Clear 9 mm pitch cones from R0.3 at Z1.56\nto R1.44 at 2.24 and R2.73 at 16.1. R2.97 rim ends at Z16.37.",
+  "reference_sha256": "d381db5fce921761347ec0823cb2f255f0e7db8699a6a1bfd369260f62777d48",
+  "sha256": "7814b7d6d35fdb6d764980d1df29529d4ab3208e927a1f0c0d4fe85885338501",
+  "check": {
+    "pitch_mm": 0.2,
+    "tolerance_mm": 0.5,
+    "original_mm3": 46776.7,
+    "drawing_mm3": 47322.4,
+    "iou": 0.9783,
+    "missing_mm3": 244.3,
+    "extra_mm3": 789.9,
+    "missing_beyond_tol_mm3": 0.7,
+    "extra_beyond_tol_mm3": 92.4,
+    "beyond_tol_pct_of_original": 0.2,
+    "surface": {
+      "pitch_mm": 0.2,
+      "tolerance_mm": 0.5,
+      "allowance_mm": 0.0,
+      "original_surface_mm2": 65187.2,
+      "drawing_surface_mm2": 64771.2,
+      "missing_surface_mm2": 393.9,
+      "extra_surface_mm2": 462.0,
+      "missing_pct_of_original_surface": 0.6,
+      "extra_pct_of_drawing_surface": 0.71
+    },
+    "explained": [],
+    "judged_by": "volume",
+    "unexplained_missing_mm3": 0.7,
+    "unexplained_extra_mm3": 92.4,
+    "unexplained_pct": 0.2,
+    "watertight": true,
+    "triangles": 55488
+  }
+}

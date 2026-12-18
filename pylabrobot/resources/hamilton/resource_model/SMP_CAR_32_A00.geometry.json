@@ -1,0 +1,51 @@
+{
+  "model": "SMP_CAR_32_A00",
+  "units": "m",
+  "up": "Z",
+  "bounds_mm": [
+    [
+      0.0,
+      -24.5,
+      0.0
+    ],
+    [
+      22.07,
+      497.0,
+      60.0
+    ]
+  ],
+  "drawn_by": "plr_drawn/models.py:SMP_CAR_32_A00",
+  "dimensions": "22 mm carrier with chamfered ends and 32 side-opening R6.75 sockets\non 15 mm pitch from Y14.5. Socket floors Z9.85, 8 mm side slots above Z17.\nA 4 mm bent handle wraps around a 10 mm inner radius at Y-10.5, Z46.",
+  "reference_sha256": "2618dcf09bf18d24723d41056f7de52d3f6295ce07a4a773691a861b891c905b",
+  "sha256": "a0f924e60e731a8bd3f53f18ed1f030498f64ee564a81cf6b1dc9c4e1830d8c4",
+  "check": {
+    "pitch_mm": 0.28,
+    "tolerance_mm": 0.5,
+    "original_mm3": 424984.7,
+    "drawing_mm3": 425067.4,
+    "iou": 0.9953,
+    "missing_mm3": 969.2,
+    "extra_mm3": 1051.9,
+    "missing_beyond_tol_mm3": 296.5,
+    "extra_beyond_tol_mm3": 18.5,
+    "beyond_tol_pct_of_original": 0.07,
+    "surface": {
+      "pitch_mm": 0.28,
+      "tolerance_mm": 0.5,
+      "allowance_mm": 0.0,
+      "original_surface_mm2": 154209.1,
+      "drawing_surface_mm2": 154795.2,
+      "missing_surface_mm2": 284.0,
+      "extra_surface_mm2": 257.9,
+      "missing_pct_of_original_surface": 0.18,
+      "extra_pct_of_drawing_surface": 0.17
+    },
+    "explained": [],
+    "judged_by": "volume",
+    "unexplained_missing_mm3": 296.5,
+    "unexplained_extra_mm3": 18.5,
+    "unexplained_pct": 0.07,
+    "watertight": true,
+    "triangles": 3312
+  }
+}

@@ -1,35 +1,63 @@
 {
- "model": "hamilton_heater_shaker",
- "units": "m",
- "up": "Z",
- "sources": {
-  "HHS_DWP_Nunc.x": "93b432c2ffa9143d078ed7cba086055d884311d402ef0f072b1a457526f15916"
- },
- "source_dir": "C:\\Users\\stefa\\plr-viz3d-scratch\\hamilton_library\\tools\\mfx_extracted",
- "transform_mm": {
-  "axes": "source (x, y-up, z) -> (x, z, y), winding reversed",
-  "translation": [
-   73.56,
-   52.36,
-   10.0
-  ]
- },
- "bounds_mm": [
-  [
-   0.001,
-   0.001,
-   0.0
+  "model": "hamilton_heater_shaker",
+  "units": "m",
+  "up": "Z",
+  "bounds_mm": [
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      147.1,
+      104.7,
+      85.9
+    ]
   ],
-  [
-   147.119,
-   104.719,
-   85.9
-  ]
- ],
- "triangles_by_finish": {
-  "satin_aluminum": 122,
-  "machined_aluminum": 344,
-  "dark_anodized": 108
- },
- "notes": "Geometry as authored by Hamilton, split by source mesh; normals from the source. Finishes are visual estimates."
+  "drawn_by": "plr_drawn/models.py:hamilton_heater_shaker",
+  "dimensions": "Hamilton Heater Shaker: a 5 high foot (X 0.8..146.3, Y 0.8..103.9, r5.5); the housing to Z 57,\ndrawn out 0.8 to X 0..147.1, Y 0..104.7, with the connector bay X 135.2.. Z 5..20 and a recess\nX ..2.8, Y 32.4..72.4 above Z 47.5; a neck to 58.9; the plate (Y 2.9..101.9, r5) to 64.4; the\nplate carrier to 72.9 (lugs at X 67.1..80.1 out to the plate's edge up to 69.6); the clamp jaws\nZ 70.9..85.9 at both X ends (the +X jaw with chamfered corner pieces to X 131.9 from Z 73.4), each with a\nstem down the housing's side over Y 32.6..72.1.",
+  "reference_sha256": "9a4e86d6f9532da5093c782ee55694796fac27040139b23ede21fbebc7a691ca",
+  "sha256": "18b0c9aaa06195247240cc80647623fc1fb0850640127d8d099e7d6052ef1d37",
+  "check": {
+    "pitch_mm": 0.33,
+    "tolerance_mm": 0.5,
+    "original_mm3": 21242.6,
+    "drawing_mm3": 1078522.4,
+    "iou": 0.0194,
+    "missing_mm3": 301.8,
+    "extra_mm3": 1057581.7,
+    "missing_beyond_tol_mm3": 29.2,
+    "extra_beyond_tol_mm3": 1035930.5,
+    "beyond_tol_pct_of_original": 4876.8,
+    "surface": {
+      "pitch_mm": 0.33,
+      "tolerance_mm": 0.5,
+      "allowance_mm": 0.5,
+      "original_surface_mm2": 64371.4,
+      "drawing_surface_mm2": 78316.7,
+      "missing_surface_mm2": 625.6,
+      "extra_surface_mm2": 12559.3,
+      "missing_pct_of_original_surface": 0.97,
+      "extra_pct_of_drawing_surface": 16.04
+    },
+    "explained": [
+      {
+        "why": "the plate carrier's top face, which the original leaves open; a solid must close it",
+        "box": [
+          2.5,
+          5.5,
+          72.3,
+          141.5,
+          99.5,
+          73.3
+        ],
+        "missing_mm2": 0.9,
+        "extra_mm2": 12169.9
+      }
+    ],
+    "judged_by": "surface: an open shell: the top of the plate carrier and the -X jaw's inner face are left open",
+    "unexplained_pct": 0.97,
+    "watertight": true,
+    "triangles": 1012
+  }
 }
